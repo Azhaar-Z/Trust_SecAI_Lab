@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrustSec AI Lab | University at Albany</title>
+
+    <meta
+      name="description"
+      content="Research on robust, trustworthy AI for cybersecurity at the University at Albany."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <style>
+      .lab-image {
+        display: block;
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 8px;
+        margin-top: 28px;
+      }
+
+      .director-image {
+        display: block;
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+        object-position: center 35%;
+        border-radius: 50%;
+        margin: 0 auto 24px;
+        border: 3px solid #eeb211;
+        box-sizing: border-box;
+      }
+
+      .director-photo {
+        margin: 0;
+        text-align: center;
+      }
+
+      @media (max-width: 768px) {
+        .lab-image {
+          height: 220px;
+          margin-top: 20px;
+        }
+
+        .director-image {
+          width: 130px;
+          height: 130px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="top-bar">
+      <div class="container">
+        <p>University at Albany &nbsp;|&nbsp; Department of Cybersecurity</p>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-name" href="#top">TrustSec AI Lab</a>
+
+        <button
+          class="menu-button"
+          id="menu-button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="#mission">Mission</a></li>
+            <li><a href="#foundations">Foundational work</a></li>
+            <li><a href="#research">Research focus</a></li>
+            <li><a href="#collaboration">Collaboration</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#members">Members</a></li>
+            <li><a class="nav-cta" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Introduction -->
+
+      <section class="intro">
+        <div class="container intro-grid">
+          <div>
+            <h1>AI that can withstand the threats it is meant to detect</h1>
+
+            <p class="lead">
+              The TrustSec AI Lab builds robust and resilient artificial
+              intelligence models to detect, withstand, and mitigate emerging
+              AI-driven cyber threats.
+            </p>
+
+            <p class="button-row">
+              <a class="button" href="#contact"> Contact the lab </a>
+
+              <a class="button button-outline" href="#research">
+                See our research
+              </a>
+            </p>
+
+            <!-- Lab photograph -->
+
+            <img
+              class="lab-image"
+              src="https://manyewade.com/TrustSecAI-Lab-Site/images/trustsec-lab-room.jpg"
+              alt="TrustSec AI Lab research workspace"
+              width="1000"
+              height="667"
+              decoding="async"
+            />
+          </div>
+
+          <!-- Lab director and information -->
+
+          <dl class="facts">
+            <div class="director-photo">
+              <dt>Lab director</dt>
+
+              <dd>
+                <img
+                  class="director-image"
+                  src="https://www.albany.edu/sites/default/files/styles/person_page_thumbnail/public/2025-08/Nour-Alhussien.jpg.avif?itok=iktWhc1g"
+                  alt="Lab director portrait"
+                  width="160"
+                  height="160"
+                  decoding="async"
+                  onerror="this.onerror=null;this.src='https://manyewade.com/TrustSecAI-Lab-Site/images/trustsec-nour.jpg';"
+                />
+
+                Nour Alhussien, Assistant Professor
+              </dd>
+            </div>
+
+            <div>
+              <dt>Department</dt>
+              <dd>Cybersecurity, University at Albany</dd>
+            </div>
+
+            <div>
+              <dt>Location</dt>
+              <dd>ETEC 310, 1220 Washington Ave, Albany, NY</dd>
+            </div>
+
+            <div>
+              <dt>Email</dt>
+              <dd>
+                <a href="mailto:nalhussien@albany.edu">
+                  nalhussien@albany.edu
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Mission -->
+
+      <section id="mission" class="section section-line">
+        <div class="container statement">
+          <h2>Mission</h2>
+
+          <p class="statement-text">
+            We build AI-driven solutions that improve the security, robustness,
+            and trustworthiness of interconnected digital systems.
+          </p>
+
+          <p>
+            AI now supports decisions in many sectors. Our work helps keep those
+            systems reliable when someone is actively trying to break them.
+          </p>
+        </div>
+      </section>
+
+      <!-- Foundational work -->
+
+      <section id="foundations" class="section section-alt">
+        <div class="container">
+          <h2>Foundational work</h2>
+
+          <p class="section-intro">
+            Four areas of machine learning and AI security support everything
+            else the lab does.
+          </p>
+
+          <dl class="topics">
+            <div>
+              <dt>Network security</dt>
+              <dd>
+                Detecting threats across complex, distributed environments.
+              </dd>
+            </div>
+
+            <div>
+              <dt>Data leakage</dt>
+              <dd>Preventing sensitive data exposure and model inversion.</dd>
+            </div>
+
+            <div>
+              <dt>Adversarial AI</dt>
+              <dd>
+                Defending against adversarial attacks and model vulnerabilities.
+              </dd>
+            </div>
+
+            <div>
+              <dt>Large language models</dt>
+              <dd>Deploying LLMs securely and reducing their risks.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Research focus -->
+
+      <section id="research" class="research">
+        <div class="container">
+          <h2>Research focus</h2>
+
+          <div class="research-list">
+            <div>
+              <h3>Adversarial robustness</h3>
+
+              <p>
+                Protecting AI systems from attacks such as fraud and intrusion.
+              </p>
+            </div>
+
+            <div>
+              <h3>IoT privacy in health</h3>
+
+              <p>
+                Improving privacy for connected health devices with generative
+                and differential privacy models.
+              </p>
+            </div>
+
+            <div>
+              <h3>LLM hallucination</h3>
+
+              <p>
+                Reducing hallucinations in language models with secure
+                retrieval-augmented generation (RAG) pipelines.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collaboration -->
+
+      <section id="collaboration" class="section">
+        <div class="container split">
+          <h2>Collaboration</h2>
+
+          <div class="split-body">
+            <p>
+              The lab works with partners inside and outside the university.
+            </p>
+
+            <ul class="plain-list">
+              <li>
+                <strong>UAlbany labs</strong>
+
+                <span>
+                  Deep learning, federated learning, and anomaly detection
+                  research.
+                </span>
+              </li>
+
+              <li>
+                <strong>Government</strong>
+
+                <span>
+                  Assessing how vulnerable AI systems are to phishing attacks.
+                </span>
+              </li>
+
+              <li>
+                <strong>Students</strong>
+
+                <span>
+                  Research positions for undergraduate and graduate students.
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+
+      <section id="education" class="section section-alt">
+        <div class="container">
+          <h2>Education impact</h2>
+
+          <p class="section-intro">
+            Lab members teach and train the next group of AI security
+            researchers.
+          </p>
+
+          <ul class="bullets bullets-wide">
+            <li>Teaching adversarial machine learning defense strategies</li>
+
+            <li>Assessing vulnerabilities in AI models</li>
+
+            <li>Training students in deep learning</li>
+
+            <li>Collaborating with industry partners</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Lab members -->
+
+      <section id="members" class="section">
+        <div class="container">
+          <h2>Lab members</h2>
+
+          <table class="members">
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Position</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Nour Alhussien</td>
+
+                <td>
+                  Assistant Professor, Department of Cybersecurity, College of
+                  Emergency Preparedness, Homeland Security and Cybersecurity
+                </td>
+              </tr>
+
+              <tr>
+                <td>Rubyat Tasnuva Hasan</td>
+                <td>Ph.D. student</td>
+              </tr>
+
+              <tr>
+                <td>Kumi Peters</td>
+                <td>Undergraduate student</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact and footer -->
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h2>TrustSec AI Lab</h2>
+
+          <p>
+            Department of Cybersecurity<br />
+            University at Albany
+          </p>
+        </div>
+
+        <div>
+          <h2>Contact</h2>
+
+          <p>
+            Nour Alhussien<br />
+
+            Office: ETEC 310<br />
+
+            <a href="mailto:nalhussien@albany.edu"> nalhussien@albany.edu </a>
+
+            <br />
+
+            <a href="tel:5184425119"> 518-442-5119 </a>
+          </p>
+        </div>
+
+        <div>
+          <h2>Address</h2>
+
+          <p>
+            UAlbany ETEC Building<br />
+            1220 Washington Ave<br />
+            Albany, NY 12203
+          </p>
+
+          <p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=1220+Washington+Ave+Albany+NY+12203"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on a map
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>
+          &copy; <span id="year">2026</span> TrustSec AI Lab, University at
+          Albany
+        </p>
+
+        <p>
+          <a href="#top">Back to top</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
